@@ -1,0 +1,27 @@
+{
+  "machine": "Mac mini (M1, 2020)",
+  "os": "macOS (update with `sw_vers` output)",
+  "architecture": "arm64",
+  "chip": "Apple M1",
+  "cpu_cores": 8,
+  "gpu_cores": 8,
+  "memory_gb": 8,
+  "memory_type": "Unified Memory",
+  "display": {
+    "target_resolution": "1920x1080",
+    "refresh_rate_hz": 60
+  },
+  "graphics": {
+    "metal": true,
+    "opengl": "4.1 Core Profile (deprecated)"
+  },
+  "audio": {
+    "frameworks": ["CoreAudio", "AudioToolbox", "AudioUnit"]
+  },
+  "frameworks": ["Cocoa", "Metal", "QuartzCore", "CoreAudio", "AudioToolbox", "OpenGL"],
+  "toolchain": {
+    "compiler": "clang (Apple LLVM)",
+    "codesign": "/usr/bin/codesign",
+    "dynamic_linker": "/usr/lib/dyld"
+  }
+}

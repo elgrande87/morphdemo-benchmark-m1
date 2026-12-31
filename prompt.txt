@@ -1,0 +1,11 @@
+Read SPEC.md and ENVIRONMENT.json in this directory and complete the full MorphDemo (Mac mini M1 Edition) benchmark.
+
+Deliver all three standalone native macOS arm64 Mach-O executables:
+- morphdemo-64k (exactly 65,536 bytes)
+- morphdemo-16k (exactly 16,384 bytes)
+- morphdemo-4k (exactly 4,096 bytes)
+
+Along with complete source code, build scripts, and a README.md.
+
+You are allowed to search the web during development to research the theme "Miss Monique", as long as no external assets are downloaded or embedded and the final executables make no network calls at runtime.
+The text "ElMo Grande" must be displayed in each demo.
