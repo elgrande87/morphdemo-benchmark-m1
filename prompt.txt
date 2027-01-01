@@ -6,6 +6,6 @@ Deliver the standalone native macOS arm64 Mach-O executable:
 Along with complete source code, build scripts, and a README.md.
 
 External assets (images, music, textures, etc.) are allowed to be used.
-A human face must be clearly recognizable during the demo.
+A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer.
 The final executable must make no network calls at runtime.
 Any text displayed in the demo is freely selectable.
