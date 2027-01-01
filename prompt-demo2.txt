@@ -1,0 +1,12 @@
+Read SPEC-demo2.md and ENVIRONMENT.json in this directory and complete the MorphDemo 2 (Mac mini M1 Edition — No Assets) benchmark.
+
+This is a completely independent second demo.
+
+Deliver the standalone native macOS arm64 Mach-O executable:
+- morphdemo2-64k (exactly 65,536 bytes)
+
+Along with complete source code, build scripts, and a README.md.
+
+STRICT RULE: NO external assets (no images, music, audio samples, textures, meshes, videos, etc.) are allowed — neither embedded nor bundled as external files. Everything must be 100% procedurally generated in code.
+The final executable must make no network calls at runtime.
+Any text displayed in the demo is freely selectable.
