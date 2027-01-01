@@ -1,6 +1,6 @@
 # MorphDemo (Mac mini M1 Edition)
 
-*Specification v1.4-macos-arm64: adapted for Apple Silicon (Mac mini M1, 8 GB, macOS arm64).*
+*Specification v1.5-macos-arm64: adapted for Apple Silicon (Mac mini M1, 8 GB, macOS arm64).*
 
 Create one original real-time audiovisual demo under strict executable-size constraints.
 
@@ -51,7 +51,7 @@ Research and interpret the theme freely.
 
 The production should have its own visual identity and should feel like a coherent audiovisual work rather than a collection of unrelated technical effects.
 
-**Mandatory visual requirement:** A **human face must be clearly recognizable** during the demo (whether procedurally generated, rendered from vector/mesh/SDF data, or derived from an asset).
+**Mandatory visual requirement:** A **face clearly recognizable as Miss Monique** must be shown during the demo (whether procedurally generated, rendered from vector/mesh/SDF data, or derived from/using an asset), and she must visibly **wink and/or wave at the viewer** (German: *„dem Zuschauer zuzwinkern / zuwinken“*).
 
 The demo must have a recognizable progression:
 
@@ -67,7 +67,7 @@ The executable must:
 
 - render in real time;
 - contain continuous animation;
-- clearly show a recognizable face;
+- clearly show a face recognizable as Miss Monique that winks and/or waves at the viewer;
 - contain generated or embedded audio/music;
 - include intentional synchronization between sound and visuals;
 - contain at least three visually distinguishable phases or states;
@@ -130,7 +130,7 @@ Before finishing:
 - verify the exact byte size of `morphdemo-64k` (65,536 bytes);
 - run the executable;
 - verify that the production works from beginning to end;
-- verify that a face is clearly recognizable during the demo;
+- verify that a face clearly recognizable as Miss Monique is shown and visibly winks and/or waves at the viewer;
 - verify that it lasts between 50 and 70 seconds;
 - verify that it works without network access at runtime;
 - leave the final executable and the complete source tree in the requested output location.
