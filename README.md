@@ -4,6 +4,9 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
 
 ## Inhalt
 
+### Gemeinsamer Start-Prompt (beide Demos in einem Lauf)
+- **`prompt.txt`** — Kombinierter Start-Prompt für das LLM, um **beide unabhängigen Demos** (`morphdemo-64k` und `morphdemo2-64k`) in einem einzigen Lauf zu erstellen.
+
 ### Demo 1 (mit Assets)
 - **`SPEC.md`** — Vollständige Spezifikation (`v1.5-macos-arm64`) mit:
   - Zielplattform: Mac mini M1 (arm64 / AArch64, 8 GB Unified Memory, Metal, Core Audio)
@@ -12,7 +15,6 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
   - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuwinken**
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
-- **`prompt.txt`** — Fertiger Start-Prompt für Demo 1.
 
 ### Demo 2 (unabhängig, ohne Assets)
 - **`SPEC-demo2.md`** — Vollständige Spezifikation (`v1.0-demo2-macos-arm64`) mit:
@@ -21,7 +23,7 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
   - **Strikte Regel: Keine Assets erlaubt** (100 % prozedurale Grafik und Audio)
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
-- **`prompt-demo2.txt`** — Fertiger Start-Prompt für Demo 2.
+- **`prompt-demo2.txt`** — Optionaler Einzel-Prompt nur für Demo 2.
 
 ### Allgemein
 - **`ENVIRONMENT.json`** — Beispiel-Umgebungsdatei für einen Mac mini M1 (8 GB). Vor dem Lauf ggf. mit den exakten Daten des eigenen Systems (`sw_vers`, `uname -m`, `system_profiler SPDisplaysDataType`) aktualisieren.
@@ -40,4 +42,4 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
    ./setup-run.sh claude-sonnet
    cd runs/claude-sonnet
    ```
-3. Gewünschtes LLM starten und den Inhalt von `prompt.txt` (Demo 1) bzw. `prompt-demo2.txt` (Demo 2) übergeben.
+3. Gewünschtes LLM starten und den Inhalt von **`prompt.txt`** übergeben (erzeugt beide Demos in einem Lauf).
