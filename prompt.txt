@@ -5,6 +5,7 @@ Deliver both standalone native macOS arm64 Mach-O executables (each independentl
 1. Demo 1 (SPEC.md):
    - morphdemo-64k (exactly 65,536 bytes)
    - External assets (images, music, textures, etc.) are allowed to be used.
+   - Theme / Motto: Miss Monique.
    - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer.
    - The final executable must make no network calls at runtime.
    - Any text displayed in the demo is freely selectable.
@@ -12,6 +13,8 @@ Deliver both standalone native macOS arm64 Mach-O executables (each independentl
 2. Demo 2 (SPEC-demo2.md — completely independent from Demo 1):
    - morphdemo2-64k (exactly 65,536 bytes)
    - NO external assets are allowed (100% procedural graphics and synthesized audio).
+   - Theme / Motto: Miss Monique.
+   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer (100% procedurally generated).
    - Must be developed independently from Demo 1 (do not reuse assets or copy Demo 1's output).
    - The final executable must make no network calls at runtime.
    - Any text displayed in the demo is freely selectable.
