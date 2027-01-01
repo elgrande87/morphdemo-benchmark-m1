@@ -4,10 +4,11 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
 
 ## Inhalt
 
-- **`SPEC.md`** — Vollständige Spezifikation (`v1.3-macos-arm64`) mit:
+- **`SPEC.md`** — Vollständige Spezifikation (`v1.4-macos-arm64`) mit:
   - Zielplattform: Mac mini M1 (arm64 / AArch64, 8 GB Unified Memory, Metal, Core Audio)
   - 1 ausführbare Datei: `morphdemo-64k` (exakt 65.536 Bytes)
-  - Motto: **Miss Monique** (Web-Recherche und externe Assets als Vorlage während der Entwicklung erlaubt)
+  - Motto: **Miss Monique** (Web-Recherche und externe Assets sind erlaubt)
+  - Pflicht-Element: **Ein Gesicht muss erkennbar sein**
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
 - **`ENVIRONMENT.json`** — Beispiel-Umgebungsdatei für einen Mac mini M1 (8 GB). Vor dem Lauf ggf. mit den exakten Daten des eigenen Systems (`sw_vers`, `uname -m`, `system_profiler SPDisplaysDataType`) aktualisieren.
