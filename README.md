@@ -8,21 +8,21 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
 - **`prompt.txt`** — Kombinierter Start-Prompt für das LLM, um **beide unabhängigen Demos** (`morphdemo-64k` und `morphdemo2-64k`) in einem einzigen Lauf zu erstellen.
 
 ### Demo 1 (mit Assets)
-- **`SPEC.md`** — Vollständige Spezifikation (`v1.5-macos-arm64`) mit:
+- **`SPEC.md`** — Vollständige Spezifikation (`v1.6-macos-arm64`) mit:
   - Zielplattform: Mac mini M1 (arm64 / AArch64, 8 GB Unified Memory, Metal, Core Audio)
   - 1 ausführbare Datei: `morphdemo-64k` (exakt 65.536 Bytes)
   - Motto: **Miss Monique** (Web-Recherche und externe Assets sind erlaubt)
-  - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuwinken**
+  - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuzwinkern**
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
 
 ### Demo 2 (unabhängig, ohne Assets)
-- **`SPEC-demo2.md`** — Vollständige Spezifikation (`v1.2-demo2-macos-arm64`) mit:
+- **`SPEC-demo2.md`** — Vollständige Spezifikation (`v1.3-demo2-macos-arm64`) mit:
   - Unabhängige zweite Demo
   - 1 ausführbare Datei: `morphdemo2-64k` (exakt 65.536 Bytes)
   - **Strikte Regel: Keine Assets in der fertigen Demo erlaubt** (100 % prozedurale Grafik und Audio; Web-Vorlagen für das Gesicht sind während der Entwicklung erlaubt)
   - Motto: **Miss Monique**
-  - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuwinken** (100 % prozedural erzeugt)
+  - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuzwinkern** (100 % prozedural erzeugt)
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
 - **`prompt-demo2.txt`** — Optionaler Einzel-Prompt nur für Demo 2.
