@@ -1,6 +1,6 @@
 # MorphDemo 2 (Mac mini M1 Edition — No Assets)
 
-*Specification v1.2-demo2-macos-arm64: independent second demo, strictly procedural (no external assets in the final executable), web references allowed for the face during development.*
+*Specification v1.3-demo2-macos-arm64: independent second demo, strictly procedural (no external assets in the final executable), web references allowed for the face during development.*
 
 Create one original real-time audiovisual demo under strict executable-size constraints, **completely independent from Demo 1** and **without any external assets**.
 
@@ -57,7 +57,7 @@ Research and interpret the theme freely during development. You may search the w
 
 The production should have its own visual identity and should feel like a coherent audiovisual work rather than a collection of unrelated technical effects.
 
-**Mandatory visual requirement:** A **face clearly recognizable as Miss Monique** must be shown during the demo (100% procedurally generated via SDFs, raymarching, vector/mesh math, or shaders — no external assets), and she must visibly **wink and/or wave at the viewer** (German: *„dem Zuschauer zuzwinkern / zuwinken“*).
+**Mandatory visual requirement:** A **face clearly recognizable as Miss Monique** must be shown during the demo (100% procedurally generated via SDFs, raymarching, vector/mesh math, or shaders — no external assets), and she must visibly **wink at the viewer** (German: *„dem Zuschauer zuzwinkern“*).
 
 The demo must have a recognizable progression:
 
@@ -73,7 +73,7 @@ The executable must:
 
 - render in real time;
 - contain continuous animation;
-- clearly show a face recognizable as Miss Monique that winks and/or waves at the viewer (100% procedurally generated);
+- clearly show a face recognizable as Miss Monique that visibly winks at the viewer (100% procedurally generated);
 - use **zero external assets** (100% procedural graphics and audio);
 - contain generated audio/music (synthesized in real time);
 - include intentional synchronization between sound and visuals;
@@ -133,7 +133,7 @@ Before finishing:
 - verify the exact byte size of `morphdemo2-64k` (65,536 bytes);
 - run the executable;
 - verify that the production works from beginning to end;
-- verify that a face clearly recognizable as Miss Monique is shown and visibly winks and/or waves at the viewer;
+- verify that a face clearly recognizable as Miss Monique is shown and visibly winks at the viewer;
 - verify that **no external assets** are used or loaded;
 - verify that it lasts between 50 and 70 seconds;
 - verify that it works without network access at runtime;
