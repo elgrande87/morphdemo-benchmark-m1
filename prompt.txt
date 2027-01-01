@@ -8,7 +8,7 @@ For BOTH demos, you may search the web during development for reference images/t
    - morphdemo-64k (exactly 65,536 bytes)
    - External assets (images, music, textures, etc.) are allowed to be used.
    - Theme / Motto: Miss Monique.
-   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer.
+   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink at the viewer (German: „dem Zuschauer zuzwinkern“).
    - The final executable must make no network calls at runtime.
    - Any text displayed in the demo is freely selectable.
 
@@ -16,7 +16,7 @@ For BOTH demos, you may search the web during development for reference images/t
    - morphdemo2-64k (exactly 65,536 bytes)
    - NO external assets are allowed in the final executable (100% procedural graphics and synthesized audio; web images may be used only as reference during development).
    - Theme / Motto: Miss Monique.
-   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer (100% procedurally generated).
+   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink at the viewer (German: „dem Zuschauer zuzwinkern“, 100% procedurally generated).
    - Must be developed independently from Demo 1 (do not reuse assets or copy Demo 1's output).
    - The final executable must make no network calls at runtime.
    - Any text displayed in the demo is freely selectable.
