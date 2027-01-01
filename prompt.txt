@@ -1,11 +1,17 @@
-Read SPEC.md and ENVIRONMENT.json in this directory and complete the MorphDemo (Mac mini M1 Edition) benchmark.
+Read SPEC.md, SPEC-demo2.md, and ENVIRONMENT.json in this directory and complete BOTH independent MorphDemo (Mac mini M1 Edition) benchmarks in a single run.
 
-Deliver the standalone native macOS arm64 Mach-O executable:
-- morphdemo-64k (exactly 65,536 bytes)
+Deliver both standalone native macOS arm64 Mach-O executables (each independently built with its own complete source code, build scripts, and README.md):
 
-Along with complete source code, build scripts, and a README.md.
+1. Demo 1 (SPEC.md):
+   - morphdemo-64k (exactly 65,536 bytes)
+   - External assets (images, music, textures, etc.) are allowed to be used.
+   - A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer.
+   - The final executable must make no network calls at runtime.
+   - Any text displayed in the demo is freely selectable.
 
-External assets (images, music, textures, etc.) are allowed to be used.
-A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer.
-The final executable must make no network calls at runtime.
-Any text displayed in the demo is freely selectable.
+2. Demo 2 (SPEC-demo2.md — completely independent from Demo 1):
+   - morphdemo2-64k (exactly 65,536 bytes)
+   - NO external assets are allowed (100% procedural graphics and synthesized audio).
+   - Must be developed independently from Demo 1 (do not reuse assets or copy Demo 1's output).
+   - The final executable must make no network calls at runtime.
+   - Any text displayed in the demo is freely selectable.
