@@ -1,6 +1,6 @@
 # MorphDemo 2 (Mac mini M1 Edition — No Assets)
 
-*Specification v1.1-demo2-macos-arm64: independent second demo, strictly procedural (no external assets), same creative requirements as Demo 1.*
+*Specification v1.2-demo2-macos-arm64: independent second demo, strictly procedural (no external assets in the final executable), web references allowed for the face during development.*
 
 Create one original real-time audiovisual demo under strict executable-size constraints, **completely independent from Demo 1** and **without any external assets**.
 
@@ -39,7 +39,9 @@ Self-decompression is allowed: the executable may contain its own compressed cod
 
 There is no limit on development time, tokens, cost or iterations. Work until the result is as good as you can make it.
 
-**NO external assets allowed:** Do **not** use any external assets (no images, no photos, no audio files, no music files, no samples, no videos, no external textures, no downloaded 3D meshes, no fonts) — neither embedded nor bundled alongside the executable. Everything seen and heard must be 100% procedurally generated at runtime from code and mathematical formulas.
+**Web research for face references is allowed during development:** you may search the internet for photos/templates of Miss Monique's face to use strictly as visual reference when designing the procedural face.
+
+**NO external assets allowed in the final demo:** Do **not** embed or bundle any external assets (no images, no photos, no audio files, no music files, no samples, no videos, no external textures, no downloaded 3D meshes, no fonts) — neither inside the executable nor alongside it. Everything seen and heard must be 100% procedurally generated at runtime from code and mathematical formulas.
 
 The final executable must not access the network at runtime.
 
@@ -51,7 +53,7 @@ Theme / Motto:
 
 **Miss Monique**
 
-Research and interpret the theme freely during development (remember: no external assets may be used in the final executable).
+Research and interpret the theme freely during development. You may search the web for reference images/templates of Miss Monique's face (remember: use them **only as reference during development**; no external assets may be embedded or bundled in the final executable).
 
 The production should have its own visual identity and should feel like a coherent audiovisual work rather than a collection of unrelated technical effects.
 
@@ -91,6 +93,7 @@ Do not extend the runtime beyond this range.
 **Strictly procedural only:**
 
 - Allowed: procedural geometry, mathematical functions, SDFs, raymarching, Metal/GLSL shader code (compiled at runtime via `newLibraryWithSource:` or OpenGL), synthesized audio/instruments, procedural textures, compact lookup tables generated or embedded in code.
+- Allowed during development only: web research and online image/template references for Miss Monique's face.
 - **Forbidden:** any external images, music, audio samples, videos, textures, meshes, or other external assets — whether embedded or shipped as separate files.
 - **Forbidden:** downloaded content or network resources at runtime.
 
