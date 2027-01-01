@@ -17,10 +17,12 @@ Angepasste Version des [MorphDemo-Benchmarks](https://github.com/TheMorpheus407/
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
 
 ### Demo 2 (unabhängig, ohne Assets)
-- **`SPEC-demo2.md`** — Vollständige Spezifikation (`v1.0-demo2-macos-arm64`) mit:
+- **`SPEC-demo2.md`** — Vollständige Spezifikation (`v1.1-demo2-macos-arm64`) mit:
   - Unabhängige zweite Demo
   - 1 ausführbare Datei: `morphdemo2-64k` (exakt 65.536 Bytes)
   - **Strikte Regel: Keine Assets erlaubt** (100 % prozedurale Grafik und Audio)
+  - Motto: **Miss Monique**
+  - Pflicht-Element: **Ein Gesicht muss klar als Miss Monique erkennbar sein und dem Zuschauer zuwinken** (100 % prozedural erzeugt)
   - Text: **frei wählbar**
   - Laufzeit: 50–70 Sekunden, Escape zum Beenden, automatisches Ende
 - **`prompt-demo2.txt`** — Optionaler Einzel-Prompt nur für Demo 2.
