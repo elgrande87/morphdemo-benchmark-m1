@@ -5,5 +5,7 @@ Deliver the standalone native macOS arm64 Mach-O executable:
 
 Along with complete source code, build scripts, and a README.md.
 
-You are allowed to search the web and use external assets (images, music, etc.) as a reference/template only during development, as long as no external assets are embedded or shipped and the final executable makes no network calls at runtime.
+External assets (images, music, textures, etc.) are allowed to be used.
+A human face must be clearly recognizable during the demo.
+The final executable must make no network calls at runtime.
 Any text displayed in the demo is freely selectable.
