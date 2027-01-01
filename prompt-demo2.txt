@@ -9,7 +9,7 @@ Along with complete source code, build scripts, and a README.md.
 
 Theme / Motto: Miss Monique.
 You may search the web during development for reference images/templates of Miss Monique's face.
-A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink and/or wave at the viewer (100% procedurally generated).
+A face clearly recognizable as Miss Monique must be shown during the demo and must visibly wink at the viewer (German: „dem Zuschauer zuzwinkern“, 100% procedurally generated).
 STRICT RULE: NO external assets (no images, music, audio samples, textures, meshes, videos, etc.) are allowed in the final executable — neither embedded nor bundled as external files. Everything must be 100% procedurally generated in code.
 The final executable must make no network calls at runtime.
 Any text displayed in the demo is freely selectable.
