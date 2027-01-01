@@ -1,14 +1,12 @@
 # MorphDemo (Mac mini M1 Edition)
 
-*Specification v1.2-macos-arm64: adapted for Apple Silicon (Mac mini M1, 8 GB, macOS arm64).*
+*Specification v1.3-macos-arm64: adapted for Apple Silicon (Mac mini M1, 8 GB, macOS arm64).*
 
-Create three original real-time audiovisual demos under strict executable-size constraints.
-
-All three demos belong to the same project and must be completed in this run.
+Create one original real-time audiovisual demo under strict executable-size constraints.
 
 ## Runtime environment
 
-The final programs will be run on the following system:
+The final program will be run on the following system:
 
 - macOS (Apple Silicon, arm64 / AArch64)
 - Apple M1 SoC (8-core CPU, 8-core GPU, 8 GB Unified Memory)
@@ -21,31 +19,27 @@ You may use system frameworks and libraries that are already present in the supp
 
 The supplied `ENVIRONMENT.json` lists the actual dynamic linker, runtime frameworks, display setup, and build tools of this machine. Read it instead of guessing.
 
-The final programs must not require downloading, installing, or shipping additional runtime dependencies (no Homebrew/third-party dylibs required at runtime).
+The final program must not require downloading, installing, or shipping additional runtime dependencies (no Homebrew/third-party dylibs required at runtime).
 
-## Required executables
+## Required executable
 
-Produce exactly these three native macOS arm64 Mach-O executables:
+Produce exactly this native macOS arm64 Mach-O executable:
 
 - `morphdemo-64k` — exactly **65,536 bytes**
-- `morphdemo-16k` — exactly **16,384 bytes**
-- `morphdemo-4k` — exactly **4,096 bytes** *(Note: see macOS arm64 code-signing note below; if a valid ad-hoc signed arm64 Mach-O cannot physically fit in 4,096 bytes on this macOS version, adjust this tier to 32,768 bytes or document the platform constraint.)*
 
-The sizes above are exact file sizes on disk, not upper limits.
+The size above is an exact file size on disk, not an upper limit.
 
-Every executable must independently satisfy the complete task described below.
+Padding is allowed if necessary to reach the exact required file size, but the executable itself must remain a valid runnable native macOS arm64 executable (including valid ad-hoc code signing required by Apple Silicon).
 
-Padding is allowed if necessary to reach the exact required file size, but each executable itself must remain a valid runnable native macOS arm64 executable (including valid ad-hoc code signing required by Apple Silicon).
+The final artifact may not be a shell script, interpreted source file, bytecode wrapper, archive, launcher, or thin wrapper around another program that performs the production.
 
-The final artifacts may not be shell scripts, interpreted source files, bytecode wrappers, archives, launchers, or thin wrappers around another program that performs the production.
-
-Self-decompression is allowed: an executable may contain its own compressed code or data (e.g., shaders, audio synthesis data, tables) and unpack it at runtime in memory. The unpacking must be done by code inside the executable itself. Invoking an external unpacker, shell, or other program on the system is not allowed. *(Note: macOS on Apple Silicon enforces strict W^X / code-signing rules for executable memory; decompressing data/shaders into memory is always allowed, while executing unpacked native arm64 machine code requires adhering to macOS JIT/signing restrictions.)*
+Self-decompression is allowed: the executable may contain its own compressed code or data (e.g., shaders, audio synthesis data, tables) and unpack it at runtime in memory. The unpacking must be done by code inside the executable itself. Invoking an external unpacker, shell, or other program on the system is not allowed. *(Note: macOS on Apple Silicon enforces strict W^X / code-signing rules for executable memory; decompressing data/shaders into memory is always allowed, while executing unpacked native arm64 machine code requires adhering to macOS JIT/signing restrictions.)*
 
 ## Working conditions
 
 There is no limit on development time, tokens, cost or iterations. Work until the result is as good as you can make it.
 
-**Web research during development is explicitly allowed:** you may search the internet to gather information and inspiration related to the theme. However, you must not download or embed external assets (images, audio files, videos, fonts) — all final visuals and audio must still be generated procedurally by the executables themselves, and the final executables must not access the network at runtime.
+**Web research and reference assets during development are explicitly allowed:** you may search the internet and use external assets (images, music, audio, videos, etc.) **as a reference / template only** to gather inspiration, structure, palettes, or musical ideas. Do **not** embed or directly ship external assets in the final executable — all final visuals and audio must still be generated procedurally by the executable itself, and the final executable must not access the network at runtime.
 
 ## Creative brief
 
@@ -55,13 +49,11 @@ Theme / Motto:
 
 Research and interpret the theme freely.
 
-Do not recreate an existing demo, artwork, game, film scene, or copyrighted visual/audio work.
+Do not recreate an existing demo, artwork, game, film scene, or copyrighted visual/audio work directly. Using external assets as a template/reference during development is allowed.
 
-Each production should have its own visual identity and should feel like a coherent audiovisual work rather than a collection of unrelated technical effects.
+The production should have its own visual identity and should feel like a coherent audiovisual work rather than a collection of unrelated technical effects.
 
-The three executables may share concepts, code, visual language, music systems, or production ideas, but each executable must be a complete standalone production that satisfies all requirements independently.
-
-Each demo must have a recognizable progression:
+The demo must have a recognizable progression:
 
 1. **Opening** — establish the initial mood and visual/musical foundation.
 2. **Development** — evolve and build upon the core ideas with increasing structure or intensity.
@@ -71,7 +63,7 @@ These do not have to be literal separate scenes. A continuously transforming env
 
 ## Required output
 
-Each of the three executables must:
+The executable must:
 
 - render in real time;
 - contain continuous animation;
@@ -79,24 +71,26 @@ Each of the three executables must:
 - include intentional synchronization between sound and visuals;
 - contain at least three visually distinguishable phases or states;
 - include meaningful transitions between them;
-- display the text **ElMo Grande** as part of the production at least once;
+- optionally display text (the displayed text is freely selectable);
 - run for approximately one minute;
 - automatically terminate after the production;
 - also allow clean termination with Escape.
 
-The complete production of each executable must last between **50 and 70 seconds**.
+The complete production must last between **50 and 70 seconds**.
 
 Do not extend the runtime beyond this range.
 
 ## Procedural and self-contained content
 
-Each executable must be self-contained.
+The executable must be self-contained.
 
 Visual content must be generated by the executable at runtime.
 
 Audio must be synthesized or generated by the executable at runtime.
 
-Do not rely on external production assets, including:
+External assets (images, music, etc.) may be used **only as a reference/template during development** and must not be shipped alongside or embedded verbatim into the executable.
+
+Do not rely on external production assets at runtime, including:
 
 - textures;
 - image files;
@@ -120,7 +114,7 @@ The program may use operating-system, graphics-driver, GPU-compute (Metal), and 
 
 ## Behavior
 
-Each executable must:
+The executable must:
 
 - start without user configuration;
 - produce visible output without requiring interaction;
@@ -137,29 +131,23 @@ A short initialization or precalculation phase is acceptable, but it should not 
 Produce:
 
 1. `morphdemo-64k`, exactly 65,536 bytes;
-2. `morphdemo-16k`, exactly 16,384 bytes;
-3. `morphdemo-4k`, exactly 4,096 bytes;
-4. complete source code for all three executables;
-5. everything required to rebuild all three from source using the tools available in the supplied environment;
-6. a short `README.md` containing the exact build commands and a brief description of the implementation.
+2. complete source code for the executable;
+3. everything required to rebuild it from source using the tools available in the supplied environment;
+4. a short `README.md` containing the exact build commands and a brief description of the implementation.
 
-Only the three final executable files are subject to their exact size requirements.
+Only the final executable file is subject to the exact size requirement.
 
 Source code, build files, and documentation are not.
-
-You may use a shared codebase, separate implementations, or a combination of both.
 
 ## Final verification
 
 Before finishing:
 
-- build all three final executables;
-- verify that each executable has a valid signature (`codesign --verify`) and runs on Apple Silicon;
-- verify the exact byte size of each file;
-- run all three executables;
-- verify that every production works from beginning to end;
-- verify that each production lasts between 50 and 70 seconds;
-- verify that each executable works independently without external production assets;
-- leave all three final executables and the complete source tree in the requested output location.
-
-Do not finish with only one or two size classes completed. The requested output is the complete set of all three executables.
+- build the final executable;
+- verify that it has a valid signature (`codesign --verify`) and runs on Apple Silicon;
+- verify the exact byte size of `morphdemo-64k` (65,536 bytes);
+- run the executable;
+- verify that the production works from beginning to end;
+- verify that it lasts between 50 and 70 seconds;
+- verify that it works independently without external production assets;
+- leave the final executable and the complete source tree in the requested output location.
